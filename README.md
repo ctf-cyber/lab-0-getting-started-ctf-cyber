@@ -344,7 +344,7 @@ Open the README.md file and edit the cell below by entering x between the [] bra
 8. Created a GCP Account [x] 
 9. Created an Azure Account [x] 
 10. Created a DigitalOcean Account [x] 
-11. Created a Slack Account and Joined the MIS547 Slack Workspace [x] 
+11. Created a Slack Account and Joined the MIS547 Slack Workspace [x]
 13. Cloned the Lab 0 repository [x] 
 </aside>
 
